@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>文件结构树 · 次数包（10 元 / 1000 次）</title>
-<meta name="description" content="文件结构树 AI 服务，按次计费，10.00 元购买 1000 次额度，用多少扣多少，不自动续费。">
+<title>文件结构树 · 节点额度包（10 元 / 1000 个新建节点）</title>
+<meta name="description" content="文件结构树是 Windows 桌面本地软件，把本地文件夹与文件结构整理成树状图或思维导图。按新建节点计次，10.00 元购买 1000 个新建节点额度，可叠加购买，无年费、无自动续费。">
 <style>
   :root{
     --bg:#f6f7f9; --card:#ffffff; --ink:#14181f; --muted:#6b7280;
@@ -58,6 +58,9 @@
   ol.steps{margin:0;padding-left:22px}
   ol.steps li{margin:10px 0;font-size:14px}
   ol.steps li b{color:var(--ink)}
+  ul.plain{margin:0;padding-left:20px}
+  ul.plain li{margin:9px 0;font-size:14px}
+  ul.plain li b{color:var(--ink)}
   .note{
     background:#fffbe6;border:1px solid #ffe58f;border-radius:12px;
     padding:12px 14px;font-size:13px;color:#7a5c00;margin-top:12px;
@@ -90,23 +93,25 @@
 <div class="wrap">
 
   <section class="hero">
-    <span class="tag">即刻收 · 额度包 · 次数</span>
+    <span class="tag">即刻收 · 功能额度包 · 新建节点次数</span>
     <h1>文件结构树</h1>
-    <p>把项目文件整理成清晰的结构树，按次计费，用多少扣多少，不订阅、不自动续费。</p>
+    <p>把本地文件夹和文件结构整理成树状图或思维导图的 Windows 桌面软件。按新建节点计次，新用户赠送 1000 个新建节点额度。</p>
   </section>
 
   <section class="card">
     <h2>价格</h2>
     <div class="price">
       <span class="amount">¥10.00</span>
-      <span class="unit">/ 次购买</span>
-      <span class="quota">获得 1000 次额度</span>
+      <span class="unit">/ 节点额度包</span>
+      <span class="quota">获得 1000 个新建节点额度</span>
     </div>
     <div class="rows">
-      <div class="row"><span class="k">收费方式</span><span class="v">额度包 · 次数</span></div>
-      <div class="row"><span class="k">计价单位</span><span class="v">10.00 元 / 1000 次</span></div>
-      <div class="row"><span class="k">单次消耗</span><span class="v">1 次 / 每生成一次</span></div>
-      <div class="row"><span class="k">有效期</span><span class="v">长期有效，用完为止</span></div>
+      <div class="row"><span class="k">收费方式</span><span class="v">功能额度包 · 按新建节点计次</span></div>
+      <div class="row"><span class="k">计价单位</span><span class="v">10.00 元 / 1000 个新建节点</span></div>
+      <div class="row"><span class="k">计量口径</span><span class="v">1 次额度 = 1 个新建节点</span></div>
+      <div class="row"><span class="k">新用户赠送</span><span class="v">1000 个新建节点额度（永久有效）</span></div>
+      <div class="row"><span class="k">购买与叠加</span><span class="v">可多次购买，额度累加</span></div>
+      <div class="row"><span class="k">年费 / 买断</span><span class="v">无</span></div>
       <div class="row"><span class="k">自动续费</span><span class="v">不开启</span></div>
       <div class="row"><span class="k">支付方式</span><span class="v">支付宝</span></div>
     </div>
@@ -115,37 +120,52 @@
   <section class="card">
     <h2>怎么使用</h2>
     <ol class="steps">
-      <li><b>购买额度</b>：在本服务内点击购买，打开支付宝完成支付，10.00 元获得 1000 次。</li>
-      <li><b>额度到账</b>：支付成功后额度自动计入你的账户，可在服务内随时查看剩余次数。</li>
-      <li><b>按次使用</b>：每次生成文件结构树消耗 1 次；次数不足时服务会提示你继续购买。</li>
-      <li><b>额度累加</b>：重复购买可叠加，已购买的次数不会因为再次购买而清零。</li>
+      <li><b>安装并打开</b>：下载安装「文件结构树」Windows 桌面版，打开后即可使用；文件与目录默认在本地处理。</li>
+      <li><b>新用户赠送</b>：首次使用即获 1000 个新建节点额度，永久有效，用完为止。</li>
+      <li><b>额度不足时购买</b>：在本页或软件内点击购买，通过支付宝「即刻收」完成支付，10.00 元获得 1000 个新建节点额度。</li>
+      <li><b>额度到账</b>：支付成功后，软件通过订单记录核验并增加对应额度，可能存在数秒延迟；剩余额度可在软件内查看。</li>
     </ol>
-    <div class="note">额度只用于本服务「文件结构树」功能，不能提现、不能转赠给其他账号。</div>
+    <div class="note">额度与当前设备关联，不支持跨设备转移，请确认后在你当前使用的设备上购买。</div>
+  </section>
+
+  <section class="card">
+    <h2>额度扣减与撤销说明</h2>
+    <ul class="plain">
+      <li><b>计量口径</b>：1 次额度 = 1 个新建节点。购买 10.00 元额度包，获得 1000 个新建节点额度。</li>
+      <li><b>只对新建节点计次</b>：手动新建、复制粘贴生成新节点、导入、模板、自动生成、拖拽生成、拆分新增等，均按实际新增节点数量扣减。</li>
+      <li><b>未提交前撤销</b>：新建后未保存、未导出、未关闭导图、未重启软件前撤销该次新建，撤销的节点不计入有效节点、不扣额度，已预扣的额度予以返还。</li>
+      <li><b>提交后</b>：保存、导出、关闭导图或重启软件后视为提交，节点计入有效节点并正式扣减；提交后删除不返还额度。</li>
+      <li><b>批量导入</b>：确认前取消不扣额度；确认后按实际新增节点数扣减；导入中途失败整体回滚，不计入有效节点。</li>
+    </ul>
   </section>
 
   <section class="card">
     <h2>服务说明</h2>
     <p style="margin:0 0 12px;font-size:14px;color:#374151">
-      本服务面向开发者与内容工作者，输入一段目录描述或项目清单，输出层级清晰、可直接复用的文件结构树文本。
-      每次请求独立计费，与生成内容的长度无关。
+      「文件结构树」是一款 Windows 桌面本地软件，用于把本地文件夹与文件结构以树状图或思维导图的方式可视化整理。
+      文件数据默认在你的电脑本地处理，软件不读取、不上传你的文件内容和目录结构。
     </p>
     <div class="rows">
-      <div class="row"><span class="k">服务形式</span><span class="v">在线服务，按次调用</span></div>
-      <div class="row"><span class="k">交付方式</span><span class="v">在线即时返回结果</span></div>
-      <div class="row"><span class="k">计费口径</span><span class="v">成功生成扣 1 次</span></div>
-      <div class="row"><span class="k">状态</span><span class="v"><span class="badge">销售中</span></span></div>
+      <div class="row"><span class="k">软件形态</span><span class="v">Windows 桌面本地软件</span></div>
+      <div class="row"><span class="k">主要用途</span><span class="v">本地目录结构可视化整理</span></div>
+      <div class="row"><span class="k">数据处理</span><span class="v">默认本地处理</span></div>
+      <div class="row"><span class="k">收费项目</span><span class="v">节点额度包（唯一收费项）</span></div>
+      <div class="row"><span class="k">额度使用范围</span><span class="v">与当前设备关联，不支持跨设备转移</span></div>
+      <div class="row"><span class="k">额度属性</span><span class="v">不支持转让、提现、兑换现金</span></div>
     </div>
+    <div class="note">软件用于辅助整理和查看目录结构，不替代系统自带的资源管理器。</div>
   </section>
 
   <section class="card">
     <h2>退款与客服</h2>
     <p style="margin:0 0 12px;font-size:14px;color:#374151">
-      未使用的次数可在购买后 7 日内申请按未使用比例退款；已消耗的次数不支持退款。
-      如遇扣费异常、额度未到账，请在 7 日内联系客服核实，核实后原路退回。
+      节点额度包属于虚拟数字化商品 / 服务，购买前请确认当前设备与使用需求。
+      已消耗的额度原则上不支持无理由退款；如遇重复支付、扣费异常、额度未到账或未使用额度误购，
+      可通过客服邮箱附订单号联系我们核实处理。
     </p>
     <div class="rows">
       <div class="row"><span class="k">客服邮箱</span><span class="v">709817049@qq.com</span></div>
-      <div class="row"><span class="k">处理时限</span><span class="v">1 个工作日内回复</span></div>
+      <div class="row"><span class="k">联系时请提供</span><span class="v">支付宝订单号</span></div>
     </div>
   </section>
 
@@ -155,37 +175,42 @@
     <details>
       <summary>用户服务协议</summary>
       <div class="body">
-        <p>1. 本服务由服务提供方独立运营，通过支付宝「即刻收」提供额度包购买与核销能力。</p>
-        <p>2. 你购买的是本服务的使用次数额度，属于虚拟服务，购买前请确认功能符合你的需求。</p>
-        <p>3. 额度仅限购买时绑定的账号使用，不支持转让、提现或兑换现金。</p>
-        <p>4. 禁止使用本服务生成违反法律法规或侵害他人权益的内容，违规账号服务方有权停止服务。</p>
-        <p>5. 因不可抗力或第三方支付通道故障导致的服务中断，双方互不承担违约责任，服务方将协助恢复或退款。</p>
+        <p>1. 「文件结构树」为 Windows 桌面本地软件，由开发者独立提供与维护；节点额度包的收款与权益管理通过支付宝「即刻收」完成。</p>
+        <p>2. 你购买的是"新建节点"额度，属于虚拟数字化商品 / 服务。购买前请确认当前设备、软件功能与使用需求是否符合预期。</p>
+        <p>3. 额度与当前设备关联，不支持跨设备转移；同一台设备正常重装或更新软件，不影响已到账的额度。</p>
+        <p>4. 额度不支持转让、提现或兑换现金，也不可用于本软件之外的其他用途。</p>
+        <p>5. 使用本软件应遵守相关法律法规，不得用于处理违法内容或侵害他人合法权益；如出现上述情形，开发者可停止提供相应服务。</p>
+        <p>6. 因不可抗力、支付通道或网络异常导致购买或到账异常，你可凭订单号通过客服邮箱联系我们核实处理。</p>
       </div>
     </details>
 
     <details>
       <summary>隐私政策</summary>
       <div class="body">
-        <p>1. 我们仅在提供服务所必需的范围内处理数据：账号标识、购买记录、扣次流水。</p>
-        <p>2. 支付由支付宝完成，我们不接触、不存储你的银行卡号、支付密码等支付敏感信息。</p>
-        <p>3. 你的输入内容仅用于生成本次结果，不用于训练模型，也不会向第三方出售或共享。</p>
-        <p>4. 你可以通过客服邮箱申请查询、更正或删除与账号相关的记录。</p>
+        <p>1. 文件内容与目录结构：软件默认在本地处理，不读取、不上传你的文件内容和目录结构。</p>
+        <p>2. 为完成购买、额度核验与防止滥用，我们会处理订单号、支付状态及必要的设备标识信息。</p>
+        <p>3. 支付由支付宝完成，我们不接触、不存储你的银行卡号、支付密码等支付敏感信息。</p>
+        <p>4. 上述信息仅用于交易处理、额度管理与必要的安全校验，不向第三方出售。</p>
+        <p>5. 你可以通过客服邮箱申请查询、更正与订单或额度相关的记录。</p>
       </div>
     </details>
 
     <details>
-      <summary>额度与扣次规则</summary>
+      <summary>额度与扣款规则</summary>
       <div class="body">
-        <p>1. 每次成功生成结果扣减 1 次额度，生成失败不计费。</p>
-        <p>2. 同一笔业务请求重复提交不会重复扣次，以首次核销结果为准。</p>
-        <p>3. 剩余次数以服务内实时查询结果为准，支付到账可能存在数秒延迟。</p>
+        <p>1. 计量口径：1 次额度对应 1 个新建节点；购买 10.00 元额度包获得 1000 个新建节点额度。</p>
+        <p>2. 仅对新建节点计次：手动新建、复制粘贴生成新节点、导入、模板、自动生成、拖拽生成、拆分新增等，按实际新增节点数量扣减。</p>
+        <p>3. 未提交前撤销：新建后未保存、未导出、未关闭、未重启前撤销该次新建，撤销的节点不计入有效节点、不扣额度，已预扣额度返还。</p>
+        <p>4. 提交后：保存、导出、关闭导图或重启软件后视为提交，节点计入有效节点并正式扣减，提交后删除不返还。</p>
+        <p>5. 批量导入：确认前取消不扣；确认后按实际新增节点数扣减；中途失败整体回滚。</p>
+        <p>6. 剩余额度以软件内实时查询结果为准，支付到账可能存在数秒延迟。</p>
       </div>
     </details>
   </section>
 
   <footer>
-    文件结构树 · 额度包（次数）<br>
-    商品由支付宝「即刻收」托管收款，收款与权益由支付宝保障
+    文件结构树 · 功能额度包（新建节点次数）<br>
+    本页由开发者提供与维护；收款与权益管理由支付宝「即刻收」提供
   </footer>
 
 </div>
