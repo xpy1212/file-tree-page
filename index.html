@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文件结构树 · 次数包（10 元 / 1000 次）</title>
+<meta name="description" content="文件结构树 AI 服务，按次计费，10.00 元购买 1000 次额度，用多少扣多少，不自动续费。">
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#14181f; --muted:#6b7280;
+    --line:#e6e8ec; --brand:#1677ff; --brand-soft:#eaf2ff; --ok:#0f9d58;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+  .hero{
+    background:linear-gradient(135deg,#1677ff 0%,#0a4fd0 100%);
+    color:#fff;border-radius:18px;padding:26px 22px;margin-bottom:16px;
+    box-shadow:0 10px 28px rgba(22,119,255,.22);
+  }
+  .hero .tag{
+    display:inline-block;font-size:12px;letter-spacing:.08em;
+    background:rgba(255,255,255,.18);padding:4px 10px;border-radius:999px;margin-bottom:12px;
+  }
+  .hero h1{margin:0 0 8px;font-size:26px;line-height:1.3;font-weight:700}
+  .hero p{margin:0;font-size:14px;opacity:.92}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:20px;margin-bottom:14px;
+  }
+  .card h2{
+    margin:0 0 14px;font-size:16px;font-weight:700;
+    display:flex;align-items:center;gap:8px;
+  }
+  .card h2::before{
+    content:"";width:4px;height:16px;border-radius:2px;background:var(--brand);display:inline-block;
+  }
+  .price{
+    display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+    background:var(--brand-soft);border-radius:12px;padding:16px 18px;margin-bottom:14px;
+  }
+  .price .amount{font-size:34px;font-weight:800;color:var(--brand);line-height:1}
+  .price .unit{font-size:15px;color:var(--muted)}
+  .price .quota{font-size:14px;color:var(--ink);font-weight:600;margin-left:auto}
+  .rows{display:grid;gap:0}
+  .row{
+    display:flex;justify-content:space-between;gap:16px;
+    padding:12px 0;border-bottom:1px dashed var(--line);font-size:14px;
+  }
+  .row:last-child{border-bottom:none}
+  .row .k{color:var(--muted);flex:0 0 auto}
+  .row .v{text-align:right;font-weight:600;word-break:break-all}
+  ol.steps{margin:0;padding-left:22px}
+  ol.steps li{margin:10px 0;font-size:14px}
+  ol.steps li b{color:var(--ink)}
+  .note{
+    background:#fffbe6;border:1px solid #ffe58f;border-radius:12px;
+    padding:12px 14px;font-size:13px;color:#7a5c00;margin-top:12px;
+  }
+  details{
+    border:1px solid var(--line);border-radius:12px;padding:0 14px;margin-bottom:10px;background:#fcfcfd;
+  }
+  details summary{
+    cursor:pointer;padding:12px 0;font-weight:600;font-size:14px;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";color:var(--muted);font-weight:400;font-size:18px}
+  details[open] summary::after{content:"–"}
+  details .body{font-size:13px;color:#374151;padding:0 0 14px;border-top:1px solid var(--line);margin-top:0}
+  details .body p{margin:10px 0 0}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding-top:12px;line-height:1.9}
+  .badge{
+    display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ok);
+    background:#eaf7ef;border-radius:999px;padding:3px 10px;font-weight:600;
+  }
+  @media (max-width:480px){
+    .hero h1{font-size:22px}
+    .price .quota{margin-left:0}
+    .price .amount{font-size:30px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <span class="tag">即刻收 · 额度包 · 次数</span>
+    <h1>文件结构树</h1>
+    <p>把项目文件整理成清晰的结构树，按次计费，用多少扣多少，不订阅、不自动续费。</p>
+  </section>
+
+  <section class="card">
+    <h2>价格</h2>
+    <div class="price">
+      <span class="amount">¥10.00</span>
+      <span class="unit">/ 次购买</span>
+      <span class="quota">获得 1000 次额度</span>
+    </div>
+    <div class="rows">
+      <div class="row"><span class="k">收费方式</span><span class="v">额度包 · 次数</span></div>
+      <div class="row"><span class="k">计价单位</span><span class="v">10.00 元 / 1000 次</span></div>
+      <div class="row"><span class="k">单次消耗</span><span class="v">1 次 / 每生成一次</span></div>
+      <div class="row"><span class="k">有效期</span><span class="v">长期有效，用完为止</span></div>
+      <div class="row"><span class="k">自动续费</span><span class="v">不开启</span></div>
+      <div class="row"><span class="k">支付方式</span><span class="v">支付宝</span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>怎么使用</h2>
+    <ol class="steps">
+      <li><b>购买额度</b>：在本服务内点击购买，打开支付宝完成支付，10.00 元获得 1000 次。</li>
+      <li><b>额度到账</b>：支付成功后额度自动计入你的账户，可在服务内随时查看剩余次数。</li>
+      <li><b>按次使用</b>：每次生成文件结构树消耗 1 次；次数不足时服务会提示你继续购买。</li>
+      <li><b>额度累加</b>：重复购买可叠加，已购买的次数不会因为再次购买而清零。</li>
+    </ol>
+    <div class="note">额度只用于本服务「文件结构树」功能，不能提现、不能转赠给其他账号。</div>
+  </section>
+
+  <section class="card">
+    <h2>服务说明</h2>
+    <p style="margin:0 0 12px;font-size:14px;color:#374151">
+      本服务面向开发者与内容工作者，输入一段目录描述或项目清单，输出层级清晰、可直接复用的文件结构树文本。
+      每次请求独立计费，与生成内容的长度无关。
+    </p>
+    <div class="rows">
+      <div class="row"><span class="k">服务形式</span><span class="v">在线服务，按次调用</span></div>
+      <div class="row"><span class="k">交付方式</span><span class="v">在线即时返回结果</span></div>
+      <div class="row"><span class="k">计费口径</span><span class="v">成功生成扣 1 次</span></div>
+      <div class="row"><span class="k">状态</span><span class="v"><span class="badge">销售中</span></span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>退款与客服</h2>
+    <p style="margin:0 0 12px;font-size:14px;color:#374151">
+      未使用的次数可在购买后 7 日内申请按未使用比例退款；已消耗的次数不支持退款。
+      如遇扣费异常、额度未到账，请在 7 日内联系客服核实，核实后原路退回。
+    </p>
+    <div class="rows">
+      <div class="row"><span class="k">客服邮箱</span><span class="v">709817049@qq.com</span></div>
+      <div class="row"><span class="k">处理时限</span><span class="v">1 个工作日内回复</span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>协议与政策</h2>
+
+    <details>
+      <summary>用户服务协议</summary>
+      <div class="body">
+        <p>1. 本服务由服务提供方独立运营，通过支付宝「即刻收」提供额度包购买与核销能力。</p>
+        <p>2. 你购买的是本服务的使用次数额度，属于虚拟服务，购买前请确认功能符合你的需求。</p>
+        <p>3. 额度仅限购买时绑定的账号使用，不支持转让、提现或兑换现金。</p>
+        <p>4. 禁止使用本服务生成违反法律法规或侵害他人权益的内容，违规账号服务方有权停止服务。</p>
+        <p>5. 因不可抗力或第三方支付通道故障导致的服务中断，双方互不承担违约责任，服务方将协助恢复或退款。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>隐私政策</summary>
+      <div class="body">
+        <p>1. 我们仅在提供服务所必需的范围内处理数据：账号标识、购买记录、扣次流水。</p>
+        <p>2. 支付由支付宝完成，我们不接触、不存储你的银行卡号、支付密码等支付敏感信息。</p>
+        <p>3. 你的输入内容仅用于生成本次结果，不用于训练模型，也不会向第三方出售或共享。</p>
+        <p>4. 你可以通过客服邮箱申请查询、更正或删除与账号相关的记录。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>额度与扣次规则</summary>
+      <div class="body">
+        <p>1. 每次成功生成结果扣减 1 次额度，生成失败不计费。</p>
+        <p>2. 同一笔业务请求重复提交不会重复扣次，以首次核销结果为准。</p>
+        <p>3. 剩余次数以服务内实时查询结果为准，支付到账可能存在数秒延迟。</p>
+      </div>
+    </details>
+  </section>
+
+  <footer>
+    文件结构树 · 额度包（次数）<br>
+    商品由支付宝「即刻收」托管收款，收款与权益由支付宝保障
+  </footer>
+
+</div>
+</body>
+</html>
