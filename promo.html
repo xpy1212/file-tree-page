@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>见林 · 把文件夹变成一张思维导图</title>
+<meta name="description" content="见林是一款 Windows 桌面软件，把本地文件夹和文件结构整理成从左向右的思维导图，纯本地运行，不上传文件内容。" />
+<link rel="icon" href="./icon.png" />
+<style>
+  :root {
+    --ink: #16202b;
+    --ink-2: #48566a;
+    --line: #e4e8ef;
+    --brand: #1f6feb;
+    --brand-2: #0f4fc4;
+    --bg: #f6f8fb;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+  /* hero */
+  .hero {
+    background: radial-gradient(1200px 380px at 50% -120px, #e8f0ff 0%, rgba(246,248,251,0) 70%), var(--bg);
+    padding: 56px 0 40px;
+    text-align: center;
+  }
+  .app-icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 10px 28px rgba(31,111,235,.18); }
+  h1 { font-size: 40px; margin: 18px 0 6px; letter-spacing: 2px; }
+  .slogan {
+    display: inline-block;
+    margin: 6px 0 14px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #1f6feb, #38b6ff);
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: 3px;
+    font-weight: 600;
+  }
+  .lead { color: var(--ink-2); font-size: 17px; max-width: 640px; margin: 0 auto 26px; }
+  .cta {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--brand); color: #fff; text-decoration: none;
+    padding: 14px 30px; border-radius: 10px; font-size: 17px; font-weight: 600;
+    box-shadow: 0 8px 20px rgba(31,111,235,.28);
+    transition: transform .15s ease, background .15s ease;
+  }
+  .cta:hover { background: var(--brand-2); transform: translateY(-1px); }
+  .meta { color: #8494a8; font-size: 13px; margin-top: 14px; }
+
+  /* sections */
+  section { padding: 46px 0; }
+  h2 { font-size: 24px; margin: 0 0 8px; }
+  .sub { color: var(--ink-2); margin: 0 0 24px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 22px 20px;
+  }
+  .card h3 { font-size: 17px; margin: 0 0 8px; }
+  .card p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+  .num {
+    width: 28px; height: 28px; border-radius: 9px; background: #eaf1ff; color: var(--brand);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 14px; margin-bottom: 12px;
+  }
+  .shot {
+    width: 100%; border-radius: 14px; border: 1px solid var(--line);
+    box-shadow: 0 14px 40px rgba(22,32,43,.08); background: #fff;
+  }
+
+  ul.feat { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 24px; }
+  ul.feat li { position: relative; padding-left: 24px; color: var(--ink-2); font-size: 15px; }
+  ul.feat li::before {
+    content: "✓"; position: absolute; left: 0; top: 0; color: var(--brand); font-weight: 700;
+  }
+
+  .download {
+    background: #fff; border: 1px solid var(--line); border-radius: 16px;
+    padding: 26px; display: flex; gap: 20px; align-items: center; justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .download .info h3 { margin: 0 0 4px; font-size: 18px; }
+  .download .info p { margin: 0; color: var(--ink-2); font-size: 14px; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 26px 0 40px;
+    color: #8494a8; font-size: 13.5px;
+    text-align: center;
+  }
+  footer a { color: var(--ink-2); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 760px) {
+    .hero { padding: 40px 0 30px; }
+    h1 { font-size: 32px; }
+    .lead { font-size: 15.5px; }
+    .grid, ul.feat { grid-template-columns: 1fr; }
+    section { padding: 34px 0; }
+    .download { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="app-icon" src="./icon.png" alt="见林 图标" />
+    <h1>见林</h1>
+    <div class="slogan">思维启航，拥抱朝阳</div>
+    <p class="lead">把电脑里的文件夹，变成一张从根到叶的思维导图。<br />看清结构、想清关系，再动手整理。</p>
+    <a class="cta" href="#download">下载 Windows 版</a>
+    <div class="meta">版本 1.0.0-beta（预发行）· Windows 10 / 11（64 位）· 约 78 MB</div>
+  </div>
+</header>
+
+<section class="wrap">
+  <h2>它解决什么问题</h2>
+  <p class="sub">资源管理器只告诉你"这层有什么"，见林告诉你"整个结构长什么样"。</p>
+  <div class="grid">
+    <div class="card">
+      <div class="num">1</div>
+      <h3>一眼看清整棵结构</h3>
+      <p>打开任意文件夹，自动铺成从左向右的树，层级深浅、分支多少、哪条线太拥挤，屏幕上直接看得见。</p>
+    </div>
+    <div class="card">
+      <div class="num">2</div>
+      <h3>先在图上看清，再动磁盘</h3>
+      <p>新建、重命名、移动、拖拽换分支都在图上完成，动作同步落到真实文件夹，改完就是改好。</p>
+    </div>
+    <div class="card">
+      <div class="num">3</div>
+      <h3>文件不出本机</h3>
+      <p>纯本地桌面软件，读取结构、生成导图都在你自己的电脑上完成，文件内容与目录结构不上传。</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>三步开始</h2>
+  <p class="sub">装好就能用，不需要注册账号。</p>
+  <div class="grid">
+    <div class="card">
+      <div class="num">1</div>
+      <h3>安装</h3>
+      <p>下载安装包，双击运行；桌面和开始菜单会生成「见林」快捷方式。</p>
+    </div>
+    <div class="card">
+      <div class="num">2</div>
+      <h3>打开一个文件夹</h3>
+      <p>点「选择文件夹」或按 Ctrl+O，选一个你想看清结构的目录。</p>
+    </div>
+    <div class="card">
+      <div class="num">3</div>
+      <h3>在图上整理</h3>
+      <p>拖拽换分支、右键新建、双击重命名；要交差就导出一张图。</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>主要功能</h2>
+  <p class="sub">日常整理文件夹会用到的，基本都在。</p>
+  <ul class="feat">
+    <li>文件夹映射成思维导图，支持深层展开与折叠</li>
+    <li>新建文件夹 / 文件，双击即改名</li>
+    <li>拖拽换分支、剪切粘贴移动，可整棵还原</li>
+    <li>连线样式、节点配色、线条粗细可调</li>
+    <li>整图搜索，快速定位某个文件在哪条分支</li>
+    <li>导出图片，直接放进汇报或文档</li>
+    <li>撤销上一步，误操作能退回</li>
+    <li>窗口默认最大化，长结构看得更完整</li>
+  </ul>
+</section>
+
+<section class="wrap" id="download">
+  <div class="download">
+    <div class="info">
+      <h3>见林 1.0.0-beta（Windows 64 位 · 预发行）</h3>
+      <p>安装包约 78 MB · 支持 Windows 10 / 11 · 安装后桌面与开始菜单均有快捷方式</p>
+    </div>
+    <a class="cta" href="https://github.com/xpy1212/file-tree-page/releases/download/v1.0.0-beta/jianlin-1.0.0-beta-setup.exe">下载安装包</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>见林 · Windows 桌面版文件结构思维导图</p>
+    <p>问题反馈与使用咨询：<a href="mailto:709817049@qq.com">709817049@qq.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
